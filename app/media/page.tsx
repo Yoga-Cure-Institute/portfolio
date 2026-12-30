@@ -585,11 +585,11 @@ export default function MediaPage() {
                           <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/15" />
                         </div>
 
-                        <h3 className="mt-2 font-display text-16px] leading-[1.2] text-[#4D3027] sm:text-[11px]">
+                        <h3 className="mt-2 font-display text-16px leading-[1.2] text-[#4D3027]">
                           {photo.title}
                         </h3>
 
-                        <p className="mt-1 text-16px] leading-[1.4] text-[#756E66] sm:text-[7px]">
+                        <p className="mt-1 text-16px leading-[1.4] text-[#756E66]">
                           {photo.description}
                         </p>
                       </article>

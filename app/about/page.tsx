@@ -98,57 +98,60 @@ export default function AboutPage() {
           </div>
 
           {/* Editorial content */}
-          <div className="grid gap-10 lg:grid-cols-[1fr_410px] lg:gap-20 xl:grid-cols-[1fr_430px]">
+          <div className="grid gap-10 lg:grid-cols-[1fr_410px] lg:gap-64 xl:grid-cols-2">
             {/* Text */}
             <div className="max-w-[700px]">
               <h2 className="font-display text-[clamp(2.3rem,4vw,3.7rem)] font-normal leading-[0.98] tracking-[-0.025em]">
-                A Vision for a Healthier
+                A brain child of
                 <br className="hidden sm:block" />
-                Humanity
+                <span className="text-[#f54900] text-7xl">Buddha Bose</span>
               </h2>
 
               <div className="mt-7 max-w-[650px] space-y-5 text-16px] leading-[1.75] text-(--ink) sm:text-[16px]">
                 <p>
-                  From ancient times India has enunciated that All life is Yoga.
-                  Over generations saints from this great land have imparted the
-                  knowledge of Yoga in various forms. The idea of developing a
-                  methodology for cure using Yoga was moulded by Sri Bhagabati
-                  Charan Ghosh to Sri Buddha Bose. Bhagabati Charan Ghosh, a
-                  disciple of Yogavatar Sri Sri Shyamacharan Lahiri and father
-                  of Sri Bishnu Charan Ghosh and Paramhansa Yogananda, was
-                  himself an advanced Kriya Yogi. Taught the tenets of Hathayoga
-                  by Sri Bishnu Charan Ghosh and initiated into the realm of
-                  self-realization through Kriya Yoga by Paramhansa Yogananda,
-                  Buddha Bose developed and refined this technique of therapy to
-                  a methodology that had far reaching effects.
+                  From ancient times, India has enunciated that All life revolve
+                  around the practice of Yoga. Over generations saints from this
+                  great land have imparted the knowledge of Yoga in various
+                  forms. The idea of developing a methodology for cure using
+                  Yoga was started by Yogi Guru Buddha Bose under the tutelage
+                  of his Guru, Sri Kuvalayananda Swami.
                 </p>
 
                 <p>
-                  He formed the Yoga Cure Institute in 1937 and it runs today
-                  based on his ideals and methods by Shri Satya Nath De. A
-                  branch of the house been under his guidance for several years.
-                  Only those persons who have mastered the techniques of Hatha
-                  Yoga and have advanced to a certain stage in self-realization
-                  are capable of properly imparting this training, which needs
-                  to be tailor-made to each and every individual. Both Rooma De
-                  and Shibnath De have been blessed by Saint Maa Sharbani and
-                  initiated by her in the ancient science of Kriya Yoga. They
-                  are among the very few authentic teachers capable of imparting
-                  this therapeutic form of yoga training in the world today.
+                  Buddha Bose formed the Yoga Cure Institute in 1937 and it runs
+                  today based on his ideals and methods by Mr. Avrakesh De. He
+                  believed only those persons who have mastered the techniques
+                  of Hatha Yoga and have advanced to a certain stage in
+                  self-realization are capable of properly imparting this
+                  training, which needs to be tailor-made to each and every
+                  individual.
+                </p>
+                <p>
+                  His daughter, Mrs. Rooma De (Nee Bose) had been looking after
+                  the Institute along with him since late 1960s and finally took
+                  her father&apos;s place in 1984. <br />
+                  Since then Rooma De along with her husband Mr. Shib Nath De
+                  had been looking after the Institute based on a vision for
+                  healthier humanity.
+                </p>
+                <p>
+                  And now the torch has been passed on to the next generation,
+                  Mr. Avrakesh De, who is carrying forward the legacy of Yoga
+                  Cure Institute with the same passion and dedication.
                 </p>
               </div>
             </div>
 
             {/* Portrait */}
             <div className="flex items-center">
-              <div className="bg-[#C3A77F] p-2 sm:p-2.5 lg:p-3">
-                <div className="relative aspect-[0.82/1] w-[260px] overflow-hidden sm:w-[300px] lg:w-[350px]">
+              <div className="bg-[#C3A77F] px-6">
+                <div className="relative aspect-[0.82/1] w-[260px] overflow-hidden sm:w-[300px] lg:w-[460px]">
                   <Image
-                    src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=900&q=85"
+                    src="/images/heritage/buddha_bose.jpg"
                     alt="Portrait representing the heritage of Yoga"
                     fill
                     sizes="(max-width: 640px) 260px, (max-width: 1024px) 300px, 350px"
-                    className="object-cover grayscale"
+                    className="object-contain"
                   />
                 </div>
               </div>

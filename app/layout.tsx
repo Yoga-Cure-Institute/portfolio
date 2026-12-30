@@ -98,13 +98,13 @@ export default function RootLayout({
               "@id": `${siteUrl}#organization`,
               name: "Yoga Cure Institute",
               url: siteUrl,
-              logo: `${siteUrl}/Yoga_Cure_Institute_Logo.png`,
+              logo: `${siteUrl}/Yoga Cure Institute Logo.png`,
               image: `${siteUrl}/images/home/home-hero.jpg`,
               description:
                 "Yoga Cure Institute provides authentic therapeutic yoga, education and healing in Kolkata.",
               foundingDate: "1937",
               telephone: "+91 9830966003",
-              email: "info@yogacureinstitute.com",
+              email: "yogacureinstitute1937@gmail.com",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "P-43B, Block H, New Alipore",
@@ -117,11 +117,7 @@ export default function RootLayout({
                 "@type": "City",
                 name: "Kolkata",
               },
-              knowsAbout: [
-                "Therapeutic yoga",
-                "Hatha Yoga",
-                "Yoga education",
-              ],
+              knowsAbout: ["Therapeutic yoga", "Hatha Yoga", "Yoga education"],
             }),
           }}
         />

@@ -23,8 +23,6 @@ const quickLinks = [
   { label: "Our Work", href: "/about" },
   { label: "Heritage", href: "/heritage" },
   { label: "Services", href: "/services" },
-  { label: "Archives", href: "/archives" },
-  { label: "Media", href: "/media" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -117,7 +115,7 @@ export default function Footer() {
         <div ref={brandRef} className="md:col-span-2 lg:col-span-1">
           <Link href="/" className="inline-flex">
             <Image
-              src="/Yoga_Cure_Institute_Logo.png"
+              src="/Yoga Cure Institute Logo.png"
               alt="Yoga Cure Institute"
               width={205}
               height={60}
@@ -160,12 +158,12 @@ export default function Footer() {
               </a>
 
               <a
-                href="mailto:info@yogacureinstitute.com"
+                href="mailto:yogacureinstitute1937@gmail.com"
                 className="flex items-start gap-3 text-sm leading-relaxed text-white/55 transition-colors duration-200 hover:text-white"
               >
                 <FiMail size={17} className="mt-0.5 shrink-0 text-[#FF6634]" />
 
-                <span>info@yogacureinstitute.com</span>
+                <span>yogacureinstitute1937@gmail.com</span>
               </a>
 
               <a
@@ -190,7 +188,7 @@ export default function Footer() {
 
           {/* Social */}
           <div>
-            <h3 className="mb-6 text-base font-semibold">Follow Us</h3>
+            {/* <h3 className="mb-6 text-base font-semibold">Follow Us</h3>
 
             <div className="mb-5 flex gap-2">
               <a
@@ -216,7 +214,7 @@ export default function Footer() {
               >
                 <FiYoutube size={18} />
               </a>
-            </div>
+            </div> */}
 
             <p className="font-display text-lg italic leading-snug text-white/50">
               Yoga for a healthier,
