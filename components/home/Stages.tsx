@@ -14,8 +14,8 @@ const stages = [
     number: "02",
     title: "Yoga Cure -- Ladies",
     description:
-      "Customized system of yoga practice for hormonal, respiratory and other health conditions.",
-    image: "/images/home/Rooma_De_Maschendrasana.jpg",
+      "Customized system of yoga practice for hormonal, respiratory and other health conditions, general fitness and anti-aging therapies.",
+    image: "/images/home/Rooma_De_Maschendrasana.png",
   },
 ];
 

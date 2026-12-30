@@ -13,8 +13,6 @@ const navItems = [
   { label: "Our Work", href: "/about" },
   { label: "Heritage", href: "/heritage" },
   { label: "Services", href: "/services" },
-  { label: "Archives", href: "/archives" },
-  { label: "Media", href: "/media" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -212,7 +210,7 @@ export default function Navbar() {
           className="shrink-0"
         >
           <Image
-            src="/Yoga_Cure_Institute_Logo.png"
+            src="/Yoga Cure Institute Logo.png"
             alt="Yoga Cure Institute"
             width={174}
             height={48}

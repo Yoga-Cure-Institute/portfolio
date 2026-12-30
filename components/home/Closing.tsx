@@ -26,8 +26,7 @@ export default function Closing() {
 
           <div>
             <p className="text-[11px] font-bold uppercase leading-[1.4] tracking-[0.14em] text-white sm:text-[12px] md:text-16px]">
-              Through Yoga A Kinder,
-              <br /> Calmer World
+              Through Yoga A Kinder, Calmer World
             </p>
           </div>
         </div>

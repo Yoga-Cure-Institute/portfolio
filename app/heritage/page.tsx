@@ -17,38 +17,31 @@ export const metadata: Metadata = {
 const lineage = [
   {
     number: "01",
-    name: "SRI BHAGABATI CHARAN GHOSH",
-    image: "/images/heritage/bhagabati-charan-ghosh.jpg",
-    description:
-      "The great liberation perfecter, his sacred yogic life stimulated the new technique of yoga therapy involving latent hastayoga.",
-  },
-  {
-    number: "02",
-    name: "SRI BISHNU CHARAN GHOSH",
-    image: "/images/heritage/bishnu-charan-ghosh.jpg",
-    description:
-      "Under the tutelage of Yogavatar, was the disciple of Mahamuni Babaji Maharaj who himself was the author of a large number of yogik text books and was said to give a large number of yogis and brahmacharis.",
-  },
-  {
-    number: "03",
     name: "BUDDHA BOSE",
-    image: "/images/heritage/buddha-bose.jpg",
+    image: "/images/heritage/buddha_bose.jpg",
     description:
       "At the age of sixteen he learnt Hatha yoga under Swami Kuvalananda. Within a short while young Buddha Bose made such rapid progress that Bishnu Charan Ghosh took him under his tutelage and within six months was asked to give a demonstration of Yoga postures in front of a large audience in Calcutta. Thereafter he was invited to give exhibitions of Yoga postures in India, Burma and America at the Columbia University, New York accompanying his Hatha Yoga Guru.",
   },
   {
-    number: "04",
+    number: "02",
     name: "ROOMA DE",
-    image: "/images/heritage/rooma-de.jpg",
+    image: "/images/heritage/Rooma De.jpg",
     description:
-      "Rooma De, was the Chief Yoga Therapist of the Institute and renowned contributor to leading dailies and periodicals on Yoga. She was trained in Hatha Yoga by her mother's father Yogindra Bishnu Charan Ghosh personally. Under his guidance she attained perfection in postures, simple and advance, to give many spellbounding demonstrations of Yoga Postures and Yoga feasts in India and Japan.",
+      "Rooma De , was the Chief Yoga Therapist of the Institute and renowned contributor to leading dailies and periodicals on Yoga. She was trained in Hatha Yoga by her father Yogi Guru Buddha Bose personally. Under his guidance she attained perfection in postures, simple and advance, to give many spell bounding demonstrations of Yoga Postures and Yoga feats in India and Japan. She has been interviewed many a times in television, dailies and leading periodicals. Further on her Father Buddha Bose gave her tutelage in the philosophy of Yoga and it is to her that her father gave all his knowledge of Yoga Therapy which she developed to perfection during her lifetime. A highly able teacher, perfectionist and competent administrator she has been constantly assisting her father since 1970 in all the daily activities of Yoga Cure Institute. In 1982 her father handed over the Chief Yoga Therapist position to her.  And since then till the year 2020 January she has been looking after the Institute with diligence and discipline till she left for her humble abode in March 2020.",
   },
+  // {
+  //   number: "03",
+  //   name: "SHIB NATH DE",
+  //   image: "/images/heritage/rooma-de.jpg",
+  //   description:
+  //     "Rooma De, was the Chief Yoga Therapist of the Institute and renowned contributor to leading dailies and periodicals on Yoga. She was trained in Hatha Yoga by her mother's father Yogindra Bishnu Charan Ghosh personally. Under his guidance she attained perfection in postures, simple and advance, to give many spellbounding demonstrations of Yoga Postures and Yoga feasts in India and Japan.",
+  // },
   {
-    number: "05",
+    number: "03",
     name: "AVRAKESH DE",
-    image: "/images/heritage/avrakesh-de.jpg",
+    image: "/images/heritage/avrakesh de.jpg",
     description:
-      "Avrakesh De has continued the work of the Institute with dedication to authentic Yoga practice and the preservation of its therapeutic tradition. His work remains connected to the lineage, discipline and teachings passed through generations.",
+      "Avrakesh De, the Current Yoga Therapist heading Yoga Cure Institute with 12 teachers under his guidance, is running the Institute with the same outlook of his Grandfather Late Yoga Guru Buddha Bose, Mother Late Yoga Guru Rooma De, curing students with any sort of physical difficulties and teaching students interested in keeping a healthy lifestyle. ",
   },
 ];
 
@@ -213,13 +206,13 @@ export default function HeritagePage() {
                   {/* Image */}
                   <div className="relative">
                     <div className="border-[9px] border-[#B47B25] bg-[#B47B25]">
-                      <div className="relative aspect-square overflow-hidden bg-[#CFC2AE]">
+                      <div className="relative aspect-3/4 overflow-hidden bg-[#CFC2AE]">
                         <Image
                           src={person.image}
                           alt={person.name}
                           fill
-                          sizes="245px"
-                          className="object-cover"
+                          sizes="320px"
+                          className="object-contain"
                         />
                       </div>
                     </div>
@@ -250,7 +243,7 @@ export default function HeritagePage() {
 
       {/* CLOSING */}
       <section className="relative overflow-hidden bg-[#EBC4A8] px-5 py-16 sm:px-8 sm:py-20 md:py-24">
-        <div className="relative mx-auto flex max-w-[1000px] flex-col items-center text-center">
+        <div className="relative mx-auto flex flex-col items-center text-center">
           <div className="mb-5 text-[#C77D17]">
             <Image
               src="/lotus-yci.svg"
@@ -261,7 +254,7 @@ export default function HeritagePage() {
           </div>
 
           <p className="font-display text-[clamp(1.8rem,3vw,2.7rem)] italic leading-tight text-[#6B3020]">
-            “A living tradition, guiding a healthier tomorrow.”
+            “A living tradition, guiding generations to live healthier.”
           </p>
 
           <div className="mt-5 h-px w-9 bg-[#FF6634]" />
