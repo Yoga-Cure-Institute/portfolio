@@ -25,7 +25,7 @@ const lineage = [
   {
     number: "02",
     name: "ROOMA DE",
-    image: "/images/heritage/Rooma De.jpg",
+    image: "/images/heritage/Rooma De.JPG",
     description:
       "Rooma De , was the Chief Yoga Therapist of the Institute and renowned contributor to leading dailies and periodicals on Yoga. She was trained in Hatha Yoga by her father Yogi Guru Buddha Bose personally. Under his guidance she attained perfection in postures, simple and advance, to give many spell bounding demonstrations of Yoga Postures and Yoga feats in India and Japan. She has been interviewed many a times in television, dailies and leading periodicals. Further on her Father Buddha Bose gave her tutelage in the philosophy of Yoga and it is to her that her father gave all his knowledge of Yoga Therapy which she developed to perfection during her lifetime. A highly able teacher, perfectionist and competent administrator she has been constantly assisting her father since 1970 in all the daily activities of Yoga Cure Institute. In 1982 her father handed over the Chief Yoga Therapist position to her.  And since then till the year 2020 January she has been looking after the Institute with diligence and discipline till she left for her humble abode in March 2020.",
   },
