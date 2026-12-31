@@ -39,7 +39,7 @@ const lineage = [
   {
     number: "03",
     name: "AVRAKESH DE",
-    image: "/images/heritage/avrakesh_de.jpg",
+    image: "/images/heritage/avrakesh_de.JPG",
     description:
       "Avrakesh De, the Current Yoga Therapist heading Yoga Cure Institute with 12 teachers under his guidance, is running the Institute with the same outlook of his Grandfather Late Yoga Guru Buddha Bose, Mother Late Yoga Guru Rooma De, curing students with any sort of physical difficulties and teaching students interested in keeping a healthy lifestyle. ",
   },
