@@ -20,7 +20,7 @@ const lineage = [
     name: "BUDDHA BOSE",
     image: "/images/heritage/buddha_bose.jpg",
     description:
-      "At the age of sixteen he learnt Hatha yoga under Swami Kuvalananda. Within a short while young Buddha Bose made such rapid progress that Bishnu Charan Ghosh took him under his tutelage and within six months was asked to give a demonstration of Yoga postures in front of a large audience in Calcutta. Thereafter he was invited to give exhibitions of Yoga postures in India, Burma and America at the Columbia University, New York accompanying his Hatha Yoga Guru.",
+      "At the age of sixteen he learnt Hatha yoga under Swami Kuvalananda. Within a short while young Buddha Bose made such rapid progress that he was asked to give a demonstration of Yoga postures in front of a large audience in Calcutta. Thereafter he was invited to give exhibitions of Yoga postures in India, Burma and America at the Columbia University, New York.",
   },
   {
     number: "02",
